@@ -45,6 +45,7 @@ local toggle_term = function()
 		state.floating = create_float({ buf = state.floating.buf })
 		if vim.bo[state.floating.buf].buftype ~= "terminal" then
 			vim.cmd.term()
+			vim.cmd("startinsert")
 		end
 	-- print(vim.inspect(state.floating))  -- print out win and buf stuff
 	else
