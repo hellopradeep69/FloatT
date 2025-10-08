@@ -55,4 +55,4 @@ end
 -- create a float term
 vim.api.nvim_create_user_command("Float", toggle_term, {})
 -- i did it my big brain
-vim.keymap.set({ "n", "t" }, "<space>t", toggle_term)
+vim.keymap.set({ "n", "t" }, "<space>tt", toggle_term, { desc = "Toggle terminal" })
